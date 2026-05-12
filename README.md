@@ -21,6 +21,7 @@ Includes:
 - ArkTS LSP integration via `@fe-essential/arkts-lsp`
 - ArkTS / HarmonyOS development skills
 - Frontend engineering workflow skills
+- User workflow skills imported from `mengfei0053/M_Skills/skills/user`
 
 ## Local development
 

@@ -8,6 +8,10 @@ Claude Code plugin containing ArkTS, HarmonyOS and frontend engineering skills.
 - `harmonyos-project`
 - `arkts-code-review`
 - `arkts-refactor`
+- `programming-standards`
+- `worktree`
+- `auto-commit-push`
+- `apply-worktree`
 
 ## LSP
 
