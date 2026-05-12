@@ -1,0 +1,18 @@
+{
+  "name": "fe-essential-plugins",
+  "owner": {
+    "name": "mengfei0053"
+  },
+  "description": "Claude Code plugins and skills for FE Essential workflows, ArkTS, and HarmonyOS development.",
+  "plugins": [
+    {
+      "name": "fe-essential",
+      "source": "./plugins/fe-essential",
+      "description": "ArkTS, HarmonyOS and frontend engineering skills for Claude Code.",
+      "version": "0.1.0",
+      "author": {
+        "name": "mengfei0053"
+      }
+    }
+  ]
+}

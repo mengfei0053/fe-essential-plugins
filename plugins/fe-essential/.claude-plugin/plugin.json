@@ -1,0 +1,10 @@
+{
+  "name": "fe-essential",
+  "description": "ArkTS, HarmonyOS and frontend engineering skills for Claude Code.",
+  "version": "0.1.0",
+  "author": {
+    "name": "mengfei0053"
+  },
+  "repository": "https://github.com/mengfei0053/fe-essential-plugins",
+  "license": "MIT"
+}

@@ -1,0 +1,26 @@
+{
+  "arkts-lsp": {
+    "command": "npx",
+    "args": [
+      "--yes",
+      "--registry",
+      "https://registry.npmjs.org/",
+      "@fe-essential/arkts-lsp"
+    ],
+    "extensionToLanguage": {
+      ".ets": "arkts"
+    },
+    "startupTimeout": 60000,
+    "shutdownTimeout": 10000,
+    "restartOnCrash": true,
+    "maxRestarts": 3,
+    "initializationOptions": {
+      "projectMarkers": [
+        "AppScope/app.json5",
+        "hvigorfile.ts",
+        "build-profile.json5",
+        "oh-package.json5"
+      ]
+    }
+  }
+}
